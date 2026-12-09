@@ -151,19 +151,6 @@ let prince = Developer {
       &nbsp; ✅ Live
     </td>
     <td width="50%" valign="top">
-      <h3>📁 <a href="https://github.com/cod-x-prince/signature-portfolio">signature-portfolio</a></h3>
-      <p>A luxury editorial portfolio and digital exhibition for **Parmbeer Singh**, designed as a luxury editorial studio, black gallery, and personal digital experience for personal-brand founders, CEOs, and operators.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-555?style=flat-square" alt="TypeScript"/>
-      </p>
-      <img src="https://img.shields.io/badge/commits-27-238636?style=flat-square"  />
-      &nbsp;
-      <img src="https://img.shields.io/github/stars/cod-x-prince/signature-portfolio?style=flat-square&color=58A6FF" />
-      &nbsp; 🟡 Building
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>📁 <a href="https://github.com/cod-x-prince/3am-devops">3am-devops</a></h3>
       <p>IncidentEnv is an OpenEnv-compatible RL environment for microservice incident response. It includes a Rust simulation core, Python environment wrappers, reward/graders, a FastAPI runtime, Torch/PPO training, a React dash…</p>
       <p>
@@ -173,6 +160,22 @@ let prince = Developer {
       &nbsp;
       <img src="https://img.shields.io/github/stars/cod-x-prince/3am-devops?style=flat-square&color=58A6FF" />
       &nbsp; 🔧 Maintenance
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📁 <a href="https://github.com/cod-x-prince/signature-portfolio">signature-portfolio</a></h3>
+      <p>**Video editor for founders. I treat your content like it's my own.**</p>
+      <p>
+        <img src="https://img.shields.io/badge/Live_Site-Visit-111827?style=flat-square&logo=vercel&logoColor=white" alt="Live site"/>
+        <img src="https://img.shields.io/badge/Walkthrough-Watch-E76F51?style=flat-square&logo=googlechrome&logoColor=white" alt="Walkthrough"/>
+        <img src="https://img.shields.io/badge/Book_a_Call-20_min-F4A261?style=flat-square&logo=googlecalendar&logoColor=white" alt="Book a call"/>
+        <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/>
+      </p>
+      <img src="https://img.shields.io/badge/commits-24-238636?style=flat-square"  />
+      &nbsp;
+      <img src="https://img.shields.io/github/stars/cod-x-prince/signature-portfolio?style=flat-square&color=58A6FF" />
+      &nbsp; ✅ Live
     </td>
     <td width="50%" valign="top">
       <h3>📁 <a href="https://github.com/cod-x-prince/rebranding">rebranding</a></h3>
