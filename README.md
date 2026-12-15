@@ -140,17 +140,6 @@ let prince = Developer {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 <a href="https://github.com/cod-x-prince/video-editing-portfolio">video-editing-portfolio</a></h3>
-      <p>A **high-performance, cinematic video editing portfolio** built with modern web technologies and an agentic workflow. Designed to showcase **short-form vertical (Instagram Reels–style) edits**, smooth micro-interactions,…</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-555?style=flat-square" alt="TypeScript"/>
-      </p>
-      <img src="https://img.shields.io/badge/commits-43-238636?style=flat-square"  />
-      &nbsp;
-      <img src="https://img.shields.io/github/stars/cod-x-prince/video-editing-portfolio?style=flat-square&color=58A6FF" />
-      &nbsp; ✅ Live
-    </td>
-    <td width="50%" valign="top">
       <h3>📁 <a href="https://github.com/cod-x-prince/signature-portfolio">signature-portfolio</a></h3>
       <p>**Video editor for founders. I treat your content like it's my own.**</p>
       <p>
@@ -159,9 +148,20 @@ let prince = Developer {
         <img src="https://img.shields.io/badge/Book_a_Call-20_min-F4A261?style=flat-square&logo=googlecalendar&logoColor=white" alt="Book a call"/>
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/>
       </p>
-      <img src="https://img.shields.io/badge/commits-34-238636?style=flat-square"  />
+      <img src="https://img.shields.io/badge/commits-57-238636?style=flat-square"  />
       &nbsp;
       <img src="https://img.shields.io/github/stars/cod-x-prince/signature-portfolio?style=flat-square&color=58A6FF" />
+      &nbsp; ✅ Live
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://github.com/cod-x-prince/video-editing-portfolio">video-editing-portfolio</a></h3>
+      <p>A **high-performance, cinematic video editing portfolio** built with modern web technologies and an agentic workflow. Designed to showcase **short-form vertical (Instagram Reels–style) edits**, smooth micro-interactions,…</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-555?style=flat-square" alt="TypeScript"/>
+      </p>
+      <img src="https://img.shields.io/badge/commits-43-238636?style=flat-square"  />
+      &nbsp;
+      <img src="https://img.shields.io/github/stars/cod-x-prince/video-editing-portfolio?style=flat-square&color=58A6FF" />
       &nbsp; ✅ Live
     </td>
   </tr>
