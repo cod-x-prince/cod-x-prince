@@ -148,7 +148,7 @@ let prince = Developer {
         <img src="https://img.shields.io/badge/Book_a_Call-20_min-F4A261?style=flat-square&logo=googlecalendar&logoColor=white" alt="Book a call"/>
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/>
       </p>
-      <img src="https://img.shields.io/badge/commits-57-238636?style=flat-square"  />
+      <img src="https://img.shields.io/badge/commits-59-238636?style=flat-square"  />
       &nbsp;
       <img src="https://img.shields.io/github/stars/cod-x-prince/signature-portfolio?style=flat-square&color=58A6FF" />
       &nbsp; ✅ Live
