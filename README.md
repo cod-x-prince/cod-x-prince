@@ -141,17 +141,17 @@ let prince = Developer {
   <tr>
     <td width="50%" valign="top">
       <h3>📁 <a href="https://github.com/cod-x-prince/signature-portfolio">signature-portfolio</a></h3>
-      <p>**Video editor for founders. I treat your content like it's my own.**</p>
+      <p>*Two tailored portfolio experiences — an interactive 3D/WebGL **Creatifolio** (`/`) and a zero-bloat, instant-load **Shortfolio** (`/shortfolio`) — powered by token-gated media streaming.*</p>
       <p>
-        <img src="https://img.shields.io/badge/Live_Site-Visit-111827?style=flat-square&logo=vercel&logoColor=white" alt="Live site"/>
-        <img src="https://img.shields.io/badge/Walkthrough-Watch-E76F51?style=flat-square&logo=googlechrome&logoColor=white" alt="Walkthrough"/>
-        <img src="https://img.shields.io/badge/Book_a_Call-20_min-F4A261?style=flat-square&logo=googlecalendar&logoColor=white" alt="Book a call"/>
+        <img src="https://img.shields.io/badge/LIVE_SITE-parmbeer.cv-09090C?style=flat-square&logo=vercel&logoColor=FAF9F6" alt="Live Site"/>
+        <img src="https://img.shields.io/badge/FAST_TRACK-%2Fshortfolio-FF8B4D?style=flat-square" alt="Shortfolio"/>
+        <img src="https://img.shields.io/badge/BOOK_A_CALL-20_MIN-151515?style=flat-square&logo=caldotcom&logoColor=FAF9F6" alt="Book a Call"/>
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/>
       </p>
-      <img src="https://img.shields.io/badge/commits-59-238636?style=flat-square"  />
+      <img src="https://img.shields.io/badge/commits-66-238636?style=flat-square"  />
       &nbsp;
       <img src="https://img.shields.io/github/stars/cod-x-prince/signature-portfolio?style=flat-square&color=58A6FF" />
-      &nbsp; ✅ Live
+      &nbsp; 🟡 Building
     </td>
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/cod-x-prince/video-editing-portfolio">video-editing-portfolio</a></h3>
