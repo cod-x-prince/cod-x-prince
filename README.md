@@ -178,15 +178,15 @@ let prince = Developer {
       &nbsp; 🔧 Maintenance
     </td>
     <td width="50%" valign="top">
-      <h3>📁 <a href="https://github.com/cod-x-prince/rebranding">rebranding</a></h3>
-      <p>A clean, editorial video-editing portfolio built with React, TypeScript, and Vite.</p>
+      <h3>📁 <a href="https://github.com/cod-x-prince/deskNotes">deskNotes</a></h3>
+      <p>> [!NOTE] > **Local & independent.** Everything stays on your PC—no accounts, no cloud sync, no ads. Update image paths above if you host screenshots or a custom icon under `docs/` or `assets/`.</p>
       <p>
-        <img src="https://img.shields.io/badge/TypeScript-555?style=flat-square" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/Rust-555?style=flat-square" alt="Rust"/>
       </p>
-      <img src="https://img.shields.io/badge/commits-15-238636?style=flat-square"  />
+      <img src="https://img.shields.io/badge/commits-19-238636?style=flat-square"  />
       &nbsp;
-      <img src="https://img.shields.io/github/stars/cod-x-prince/rebranding?style=flat-square&color=58A6FF" />
-      &nbsp; 🟡 Building
+      <img src="https://img.shields.io/github/stars/cod-x-prince/deskNotes?style=flat-square&color=58A6FF" />
+      &nbsp; 🔥 Shipping
     </td>
   </tr>
 </table>
